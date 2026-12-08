@@ -59,7 +59,7 @@ export function CitationTrail({ articles }: CitationTrailProps) {
                       width: "28px",
                       height: "28px",
                       borderRadius: "6px",
-                      background: isCase ? "rgba(56, 189, 248, 0.12)" : "rgba(99, 102, 241, 0.12)",
+                      background: isCase ? "var(--status-active-bg)" : "var(--status-neutral-bg)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -99,9 +99,9 @@ export function CitationTrail({ articles }: CitationTrailProps) {
                       fontWeight: 600,
                       padding: "2px 8px",
                       borderRadius: "9999px",
-                      background: "rgba(99, 102, 241, 0.1)",
+                      background: "var(--status-neutral-bg)",
                       color: "var(--accent-teal)",
-                      border: "1px solid rgba(99, 102, 241, 0.2)",
+                      border: "1px solid var(--status-neutral-border)",
                     }}
                   >
                     Rank signal {Math.round(article.relevance_score * 100)}%
